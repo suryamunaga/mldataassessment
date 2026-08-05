@@ -6,3 +6,4 @@ scipy
 xgboost
 lightgbm
 catboost
+python 3.10
